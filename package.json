@@ -21,7 +21,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Xcode Classic (Dark)",
+        "label": "Xcode Super Classic (Dark)",
         "uiTheme": "vs-dark",
         "path": "./themes/Xcode Classic Dark.json"
       }

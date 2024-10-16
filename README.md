@@ -8,5 +8,4 @@
  
 - Xcode Default (Dark)
    
-![Xcode Classic (Dark) Screenshot](https://drive.google.com/uc?export=view&id=1ekbcRZhkyulyFov8H8RRnlDyKomCilt_)
- 
+![Xcode Classic (Dark) Screenshot] (https://raw.githubusercontent.com/superuse/xcode-theme/master/screenshots/xcode-classic-dark.png) 
