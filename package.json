@@ -1,0 +1,30 @@
+{
+  "name": "better-xcode-theme",
+  "displayName": "Xcode Theme",
+  "description": "Xcode Theme, ported to VS Code",
+  "icon": "images/icon.png",
+  "version": "5.0.0",
+  "scripts": {
+    "build": "vsce package"
+  },
+  "engines": {
+    "vscode": "^1.94.2"
+  },
+  "publisher": "superwindcloud",
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/SuperWindcloud/better_xcode_vscode"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Xcode Classic (Dark)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Xcode Classic Dark.json"
+      }
+    ]
+  }
+}
