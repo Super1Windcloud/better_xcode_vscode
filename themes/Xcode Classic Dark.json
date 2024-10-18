@@ -421,7 +421,7 @@
         "punctuation.terminator.statement"
       ],
       "settings": {
-        "foreground": "#505050"
+        "foreground": "#DFDFE0"
       }
     },
     {
