@@ -105,7 +105,8 @@
   "tokenColors": [
     {
       "scope": [
-        "comment.line"
+        "comment.line",
+        "punctuation.definition.comment"
       ],
       "settings": {
         "foreground": "#7F8C99",
@@ -115,7 +116,6 @@
     {
       "scope": [
         "comment.block",
-        "punctuation.definition.comment"
       ],
       "settings": {
         "foreground": "#629755",
