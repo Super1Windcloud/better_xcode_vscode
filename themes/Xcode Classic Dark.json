@@ -105,11 +105,30 @@
   "tokenColors": [
     {
       "scope": [
-        "comment",
+        "comment.line"
+      ],
+      "settings": {
+        "foreground": "#7F8C99",
+        "fontStyle": "bold  "
+      }
+    },
+    {
+      "scope": [
+        "comment.block",
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#A0D07D"
+        "foreground": "#629755",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "comment.documentation"
+      ],
+      "settings": {
+        "foreground": "#629755",
+        "fontStyle": "italic"
       }
     },
     {
