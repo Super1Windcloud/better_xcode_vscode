@@ -8,7 +8,7 @@
     "build": "vsce package"
   },
   "engines": {
-    "vscode": "^1.94.2"
+    "vscode": "^1.90.0"
   },
   "publisher": "superwindcloud",
   "categories": [
